@@ -1,5 +1,5 @@
 context:
-  version: "12.0.0"
+  version: "12.0.4"
 
 package:
   name: paket
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/fsprojects/paket/archive/${{ version }}.tar.gz
-  sha256: eb64cc927aefa9003bb6248a242d9b816881ca55717c2a3e36332af1b3c5c597
+  sha256: 40be2b3209dad7836ab777cf699eeb80cc2f8aad168fba8400736bfcc5afdd49
 
 build:
   number: 0
